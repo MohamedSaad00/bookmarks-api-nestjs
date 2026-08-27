@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.env
+.env.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Tests
+coverage/
+.nyc_output
+
+# IDE
+.idea/
+.vscode/
+*.sw?
+.DS_Store
